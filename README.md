@@ -63,3 +63,11 @@
  **Стек:** Windows 10, Яндекс. Браузер, Google Chromе, DevTools, Realme 13 5g, Android 16.0, Postman v12.10.0.
  
  **Цель тестирования:** Протестировать веб-приложение, протестировать мобильное приложение, протестировать API
+
+ ## Контакты
+
+Автор: Ушаков Андрей
+
+GitHub: https://github.com/despaer1987-dev
+Telegram: https://t.me/Kovu_Lion
+E-mail Despaer1987@gmail.com
