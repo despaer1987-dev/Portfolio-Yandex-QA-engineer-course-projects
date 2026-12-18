@@ -1,1 +1,1 @@
-# Portfolio-Yandex-QA-engineer-course-projects
+# despaer1987 - Ушаков Андрей 
