@@ -69,5 +69,7 @@
 Автор: Ушаков Андрей
 
 GitHub: https://github.com/despaer1987-dev
+
 Telegram: https://t.me/Kovu_Lion
+
 E-mail Despaer1987@gmail.com
